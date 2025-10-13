@@ -1,0 +1,14 @@
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\bin\Debug\net8.0\Prog7312_Task4_SortedDictionary.exe
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\bin\Debug\net8.0\Prog7312_Task4_SortedDictionary.deps.json
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\bin\Debug\net8.0\Prog7312_Task4_SortedDictionary.runtimeconfig.json
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\bin\Debug\net8.0\Prog7312_Task4_SortedDictionary.dll
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\bin\Debug\net8.0\Prog7312_Task4_SortedDictionary.pdb
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.AssemblyInfoInputs.cache
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.AssemblyInfo.cs
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.csproj.CoreCompileInputs.cache
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.dll
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\refint\Prog7312_Task4_SortedDictionary.dll
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.pdb
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\Prog7312_Task4_SortedDictionary.genruntimeconfig.cache
+C:\Users\27682\source\repos\Prog7312_Task4_SortedDictionary\Prog7312_Task4_SortedDictionary\obj\Debug\net8.0\ref\Prog7312_Task4_SortedDictionary.dll

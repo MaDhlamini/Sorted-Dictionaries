@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Prog7312_Task4_SortedDictionary/1.0.0": {
+        "runtime": {
+          "Prog7312_Task4_SortedDictionary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prog7312_Task4_SortedDictionary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
